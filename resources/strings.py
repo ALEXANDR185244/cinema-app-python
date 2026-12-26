@@ -1,0 +1,25 @@
+class Strings:
+    APP_TITLE = "Кинотеатр — Афиша и Отзывы"
+    LOGIN_TITLE = "Вход в систему"
+    REGISTER_TITLE = "Регистрация"
+    USERNAME_HINT = "Логин"
+    PASSWORD_HINT = "Пароль"
+    LOGIN_BTN = "Войти"
+    REGISTER_BTN = "Зарегистрироваться"
+    SWITCH_TO_REG = "Нет аккаунта? Зарегистрироваться"
+    SWITCH_TO_LOGIN = "Уже есть аккаунт? Войти"
+    
+    NAV_FEED = "Афиша"
+    NAV_FAV = "Избранное"
+    NAV_PROFILE = "Профиль"
+    NAV_ADMIN = "Админ"
+    
+    ERR_EMPTY_FIELDS = "Заполните все обязательные поля!"
+    ERR_INVALID_YEAR = "Год должен быть числом (например, 2024)"
+    ERR_AUTH = "Неверный логин или пароль"
+    ERR_USER_EXISTS = "Такой пользователь уже существует"
+    
+    ADD_MOVIE_TITLE = "Добавить новый фильм"
+    MOVIE_ADDED = "Фильм успешно добавлен!"
+    COMMENT_ADDED = "Отзыв опубликован!"
+    PROFILE_SAVED = "Профиль обновлен!"
